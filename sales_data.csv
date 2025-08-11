@@ -1,0 +1,101 @@
+order_id,order_date,customer_id,customer_name,product_id,product_names,categories,quantity,price,total
+0,2014-04-25,490,Customer_3970,206,Paper,Stationery,5,9.62,48.099999999999994
+1,2019-07-31,172,Customer_13783,209,Coffee Maker,Electronics,4,81.45,325.8
+2,2011-12-03,466,Customer_30413,208,Notebook,Stationery,1,90.69,90.69
+3,2021-06-06,277,Customer_8258,203,Chair,Office,6,38.69,232.14
+4,2017-04-06,844,Customer_3942,211,Plastic Cups,Sundry,3,16.53,49.59
+5,2019-01-13,152,Customer_16183,203,Chair,Office,10,98.11,981.1
+6,2018-02-28,800,Customer_1915,206,Paper,Stationery,1,3.07,3.07
+7,2019-08-21,237,Customer_15454,207,Pen,Stationery,4,88.12,352.48
+8,2010-05-15,558,Customer_24749,205,Printer,Electronics,3,82.45,247.35000000000002
+9,2023-09-06,127,Customer_12789,202,Desk,Office,2,86.18,172.36
+10,2017-07-30,274,Customer_12784,200,Laptop,Electronics,3,36.99,110.97
+11,2021-11-19,750,Customer_27244,208,Notebook,Stationery,7,81.72,572.04
+12,2020-10-22,311,Customer_12882,203,Chair,Office,4,43.0,172.0
+13,2016-07-07,618,Customer_31398,204,Monitor,Electronics,5,25.97,129.85
+14,2021-11-20,441,Customer_12896,200,Laptop,Electronics,2,57.52,115.04
+15,2014-01-07,512,Customer_13961,210,Cabinet,Office,1,73.48,73.48
+16,2021-01-29,103,Customer_26244,204,Monitor,Electronics,6,52.32,313.92
+17,2018-07-08,903,Customer_4923,209,Coffee Maker,Electronics,2,22.71,45.42
+18,2014-11-30,527,Customer_3106,207,Pen,Stationery,7,44.11,308.77
+19,2016-01-23,843,Customer_20231,202,Desk,Office,8,69.91,559.28
+20,2018-04-23,983,Customer_26764,204,Monitor,Electronics,3,26.93,80.78999999999999
+21,2017-07-24,361,Customer_24688,203,Chair,Office,1,85.26,85.26
+22,2017-10-04,907,Customer_4835,209,Coffee Maker,Electronics,2,91.81,183.62
+23,2018-10-02,627,Customer_4525,200,Laptop,Electronics,10,80.52,805.1999999999999
+24,2015-07-24,815,Customer_17432,209,Coffee Maker,Electronics,7,7.26,50.82
+25,2011-02-12,456,Customer_13493,208,Notebook,Stationery,7,80.05,560.35
+26,2022-07-27,722,Customer_11603,210,Cabinet,Office,10,60.68,606.8
+27,2015-10-18,402,Customer_26395,203,Chair,Office,4,81.86,327.44
+28,2023-03-04,818,Customer_9392,208,Notebook,Stationery,7,92.79,649.5300000000001
+29,2011-05-21,948,Customer_24006,207,Pen,Stationery,6,43.31,259.86
+30,2023-09-29,219,Customer_4365,211,Plastic Cups,Sundry,10,34.91,349.09999999999997
+31,2023-02-01,784,Customer_10549,210,Cabinet,Office,6,58.16,348.96
+32,2022-08-30,759,Customer_7282,204,Monitor,Electronics,5,27.81,139.04999999999998
+33,2022-04-10,741,Customer_28165,208,Notebook,Stationery,4,85.63,342.52
+34,2020-01-18,538,Customer_24568,203,Chair,Office,4,80.57,322.28
+35,2016-04-15,522,Customer_5095,204,Monitor,Electronics,3,69.46,208.38
+36,2017-10-22,394,Customer_4055,209,Coffee Maker,Electronics,3,41.61,124.83
+37,2012-01-03,359,Customer_16440,205,Printer,Electronics,7,60.62,424.34
+38,2020-08-12,548,Customer_7732,202,Desk,Office,9,93.14,838.26
+39,2020-02-18,214,Customer_5508,208,Notebook,Stationery,1,64.44,64.44
+40,2012-03-23,911,Customer_28405,209,Coffee Maker,Electronics,4,92.72,370.88
+41,2015-12-30,383,Customer_28065,202,Desk,Office,7,82.32,576.24
+42,2011-10-29,636,Customer_31474,206,Paper,Stationery,10,40.7,407.0
+43,2020-02-23,422,Customer_29988,204,Monitor,Electronics,10,64.22,642.2
+44,2012-04-28,306,Customer_29680,205,Printer,Electronics,9,81.93,737.3700000000001
+45,2019-02-26,476,Customer_18306,211,Plastic Cups,Sundry,1,89.87,89.87
+46,2023-07-07,962,Customer_7492,206,Paper,Stationery,6,52.57,315.42
+47,2014-02-10,500,Customer_13626,206,Paper,Stationery,3,18.95,56.849999999999994
+48,2013-08-30,855,Customer_18853,210,Cabinet,Office,3,96.97,290.90999999999997
+49,2013-02-24,803,Customer_14934,201,Smartphone,Electronics,6,68.72,412.32
+50,2017-01-30,336,Customer_18910,209,Coffee Maker,Electronics,2,84.4,168.8
+51,2023-12-20,154,Customer_24741,204,Monitor,Electronics,10,96.44,964.4
+52,2011-06-25,276,Customer_29151,206,Paper,Stationery,4,93.04,372.16
+53,2011-10-07,714,Customer_4855,206,Paper,Stationery,6,93.87,563.22
+54,2015-06-22,600,Customer_9283,210,Cabinet,Office,7,12.63,88.41000000000001
+55,2013-10-31,970,Customer_17161,205,Printer,Electronics,4,6.35,25.4
+56,2016-10-02,240,Customer_8213,201,Smartphone,Electronics,4,44.99,179.96
+57,2021-04-15,996,Customer_5736,204,Monitor,Electronics,5,85.49,427.45
+58,2018-09-15,665,Customer_1708,211,Plastic Cups,Sundry,10,20.86,208.6
+59,2010-08-31,838,Customer_6755,210,Cabinet,Office,8,72.49,579.92
+60,2021-07-20,120,Customer_17249,201,Smartphone,Electronics,3,73.52,220.56
+61,2020-02-26,681,Customer_29525,208,Notebook,Stationery,6,22.67,136.02
+62,2011-02-10,269,Customer_14090,210,Cabinet,Office,5,70.85,354.25
+63,2019-05-19,664,Customer_737,204,Monitor,Electronics,10,48.9,489.0
+64,2014-08-01,881,Customer_487,210,Cabinet,Office,2,50.45,100.9
+65,2018-12-23,883,Customer_11358,208,Notebook,Stationery,2,98.08,196.16
+66,2012-03-08,305,Customer_6965,201,Smartphone,Electronics,7,4.85,33.949999999999996
+67,2014-06-05,186,Customer_5022,210,Cabinet,Office,6,60.54,363.24
+68,2020-01-27,198,Customer_26683,204,Monitor,Electronics,1,3.3,3.3
+69,2014-06-25,970,Customer_12021,202,Desk,Office,10,82.38,823.8
+70,2021-11-09,668,Customer_3708,203,Chair,Office,8,30.69,245.52
+71,2021-09-19,609,Customer_1662,211,Plastic Cups,Sundry,2,51.57,103.14
+72,2020-02-09,378,Customer_28286,204,Monitor,Electronics,9,92.5,832.5
+73,2023-08-13,479,Customer_28589,211,Plastic Cups,Sundry,6,68.48,410.88
+74,2019-06-21,191,Customer_18114,211,Plastic Cups,Sundry,1,42.91,42.91
+75,2020-03-19,610,Customer_8011,208,Notebook,Stationery,9,99.48,895.32
+76,2019-08-20,274,Customer_26497,211,Plastic Cups,Sundry,4,98.3,393.2
+77,2011-08-26,160,Customer_5473,205,Printer,Electronics,2,66.88,133.76
+78,2022-01-16,319,Customer_30045,208,Notebook,Stationery,6,62.14,372.84000000000003
+79,2017-08-29,745,Customer_27347,209,Coffee Maker,Electronics,7,45.06,315.42
+80,2019-11-14,537,Customer_24226,200,Laptop,Electronics,7,95.98,671.86
+81,2015-11-01,563,Customer_22960,208,Notebook,Stationery,2,47.42,94.84
+82,2018-07-22,972,Customer_10011,205,Printer,Electronics,9,71.46,643.14
+83,2012-09-02,795,Customer_28738,204,Monitor,Electronics,2,77.14,154.28
+84,2010-01-19,960,Customer_21991,205,Printer,Electronics,5,23.07,115.35
+85,2017-11-27,966,Customer_9818,210,Cabinet,Office,8,76.8,614.4
+86,2019-04-22,808,Customer_15465,204,Monitor,Electronics,1,63.32,63.32
+87,2018-03-09,372,Customer_2715,201,Smartphone,Electronics,6,73.02,438.12
+88,2020-01-29,506,Customer_30554,207,Pen,Stationery,6,60.28,361.68
+89,2023-01-18,660,Customer_12601,205,Printer,Electronics,8,39.87,318.96
+90,2016-11-03,953,Customer_3529,207,Pen,Stationery,3,3.61,10.83
+91,2014-03-11,334,Customer_780,209,Coffee Maker,Electronics,4,20.9,83.6
+92,2020-09-16,246,Customer_129,208,Notebook,Stationery,9,73.36,660.24
+93,2016-06-13,423,Customer_8953,206,Paper,Stationery,8,55.42,443.36
+94,2021-11-27,434,Customer_5572,200,Laptop,Electronics,1,43.51,43.51
+95,2015-08-11,528,Customer_24459,205,Printer,Electronics,1,23.19,23.19
+96,2023-11-01,404,Customer_3165,208,Notebook,Stationery,9,2.73,24.57
+97,2013-04-03,987,Customer_23159,208,Notebook,Stationery,7,44.32,310.24
+98,2018-10-23,208,Customer_3799,203,Chair,Office,9,90.09,810.8100000000001
+99,2011-06-23,123,Customer_25840,206,Paper,Stationery,7,80.98,566.86
